@@ -31,4 +31,4 @@
 * `PhonixCreateRandom(asset_index_arr, [fadeIn], [fadeOut], [group])`
 
 ### Misc
-* `PhonixValueIsValid(value)`
+* [`PhonixValueIsValid(value)`](https://github.com/Andre-404/Phonix/wiki/Miscellaneous#phonixvalueisvalidvalue)
