@@ -18,11 +18,11 @@
 
 ### Audio Mangemnt
 * `PhonixPlay(pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
+* `PhonixTransition(soundId, next_pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
 * `PhonixStop(index)`
 * `PhonixStopNow(index)`
 * `PhonixPause(index)`
 * `PhonixUnpause(index)`
-* `PhonixTransition(soundId, next_pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
 * `PhonixSetFade(pattern, fadeIn, fadeOut)`
 
 ### Patterns
