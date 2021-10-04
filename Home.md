@@ -12,9 +12,9 @@
 
 
 ### Group Managment
-* `PhonixCreateGroup(groupName, gain)`
-* `PhonixSetGroupGain(groupName, gain)`
-* `PhonixGetGroupGain(groupName)`
+* [`PhonixCreateGroup(groupName, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixcreategroupgroupname-gain)
+* [`PhonixSetGroupGain(groupName, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixsetgroupgaingroupname-gain)
+* [`PhonixGetGroupGain(groupName)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgetgroupgaingroupname)
 
 ### Audio Mangemnt
 * `PhonixPlay(pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
