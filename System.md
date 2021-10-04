@@ -1,4 +1,4 @@
-### `PhonicTick()`
+### `PhonixTick()`{#PhonixTick}
 Returns: N/A
 | Name      | Datatype    | Description |
 | ----------| ----------- | ----------  |
