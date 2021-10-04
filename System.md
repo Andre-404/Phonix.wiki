@@ -1,3 +1,11 @@
+### `PhonixConfig()`
+Returns: N/A
+| Name      | Datatype    | Description |
+| ----------| ----------- | ----------  |
+| None      |             |             |
+
+This script contains several macros to customize the behavior of Phonix. You should edit these macros to customize Phonix for your own purpose.
+
 ### `PhonixTick()`
 Returns: N/A
 | Name      | Datatype    | Description |
