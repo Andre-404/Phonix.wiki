@@ -6,8 +6,8 @@
 ### System
 * [`PhonixTick()`](https://github.com/Andre-404/Phonix/wiki/System#phonixtick)
 * [`PhonixCreateListener(x, y)`](https://github.com/Andre-404/Phonix/wiki/System#phonixcreatelistenerx-y)
-* `PhonixSetMasterGain(gain)`
-* `PhonixGetMasterGain()`
+* [`PhonixSetMasterGain(gain)`](https://github.com/Andre-404/Phonix/wiki/System#phonixsetmastergaingain)
+* [`PhonixGetMasterGain()`](https://github.com/Andre-404/Phonix/wiki/System#phonixgetmastergain)
 
 
 ### Group Managment
