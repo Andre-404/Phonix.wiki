@@ -75,6 +75,17 @@ This will resume the provided sound(if a sound player struct is provided), if a 
 
 Note: The sound can be stopped even while it's resuming.
 
+### `PhonixSetFade(pattern, fadeIn, fadeOut)`
+  Returns: N/A
+
+  | Name      | Datatype    | Description |
+  | ----------| ----------- | ----------  |
+  | pattern      |[pattern](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#patterns)     |The pattern whose fade values you want to change|
+  | fadeIn| real | fade in time(in **milliseconds**)  |
+  | fadeOut| real | fade out time(in **milliseconds**)  |
+
+Sets the fade in/out time for a pattern.
+
 
 
 
