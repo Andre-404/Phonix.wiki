@@ -1,6 +1,8 @@
 # Sound player methods
 When either `PhonixPlay()` or `PhonixTransitio()` functions are used, they will return a sound player struct, below are the available public methods of that struct:
 
+Note: **No method** outside of `.IsFinished()` will work if the sound is marked a finished.
+
 ### Getters
 
 <details>
