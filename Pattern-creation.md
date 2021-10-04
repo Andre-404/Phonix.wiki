@@ -15,7 +15,7 @@ All of the below function will return a `pattern` struct which can then be used 
 The single pattern plays a single sound with a optional fade in/out, it can also be looped. If `loop` is set to true, the sound will loop indefinitely until it's stopped by either `PhonixStop()` or `PhonixStopNow()`.
 
 ### `PhonixCreateQueue(assetIndexArr, loop, [fadeIn], [fadeOut], [group])`
-  Returns: N/A
+  Returns: a pattern struct
 
   | Name      | Datatype    | Description |
   | ----------| ----------- | ----------  |
@@ -28,7 +28,7 @@ The single pattern plays a single sound with a optional fade in/out, it can also
 The queue pattern will play the sounds in order in the `assetIndexArr` with the optional fade in/out in between, if `loop` is set to `true` when the queue finishes with the last sound in the array, it will loop back to the first sound in the array.
 
 ### `PhonixCreateRandom(assetIndexArr, loop, [fadeIn], [fadeOut], [group])`
-  Returns: N/A
+  Returns: a pattern struct
 
   | Name      | Datatype    | Description |
   | ----------| ----------- | ----------  |
