@@ -12,9 +12,9 @@
 
 
 ### Group Managment
-* [`PhonixCreateGroup(group_name, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixcreategroupgroupname-gain)
-* [`PhonixSetGroupGain(group_name, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixsetgroupgaingroupname-gain)
-* [`PhonixGetGroupGain(group_name)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgetgroupgaingroupname)
+* [`PhonixCreateGroup(groupName, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixcreategroupgroupname-gain)
+* [`PhonixSetGroupGain(groupName, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixsetgroupgaingroupname-gain)
+* [`PhonixGetGroupGain(groupName)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgetgroupgaingroupname)
 
 ### Audio Mangemnt
 * [`PhonixPlay(pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixplaypattern-priority-x-y-z-falloff_ref-falloff_max-falloff_factor)
@@ -26,9 +26,9 @@
 * [`PhonixSetFade(pattern, fadeIn, fadeOut)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixsetfadepattern-fadein-fadeout)
 
 ### Patterns
-* [`PhonixCreateSingle(asset_index, loop, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatesingleassetindex-loop-fadein-fadeout-group)
-* [`PhonixCreateQueue(asset_index_arr, loop, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatequeueassetindexarr-loop-fadein-fadeout-group)
-* [`PhonixCreateRandom(asset_index_arr, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreaterandomassetindexarr-loop-fadein-fadeout-group)
+* [`PhonixCreateSingle(assetIndex, loop, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatesingleassetindex-loop-fadein-fadeout-group)
+* [`PhonixCreateQueue(assetIndexArr, loop, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatequeueassetindexarr-loop-fadein-fadeout-group)
+* [`PhonixCreateRandom(assetIndexArr, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreaterandomassetindexarr-loop-fadein-fadeout-group)
 
 ### Misc
 * [`PhonixValueIsValid(value)`](https://github.com/Andre-404/Phonix/wiki/Miscellaneous#phonixvalueisvalidvalue)
