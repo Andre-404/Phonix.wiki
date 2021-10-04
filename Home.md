@@ -23,7 +23,7 @@
 * [`PhonixStopNow(index)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixstopnowindex)
 * [`PhonixPause(index)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixpauseindex)
 * [`PhonixResume(index)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixresumeindex)
-* `PhonixSetFade(pattern, fadeIn, fadeOut)`
+* [`PhonixSetFade(pattern, fadeIn, fadeOut)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixsetfadepattern-fadein-fadeout)
 
 ### Patterns
 * [`PhonixCreateSingle(asset_index, loop, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatesingleassetindex-loop-fadein-fadeout-group)
