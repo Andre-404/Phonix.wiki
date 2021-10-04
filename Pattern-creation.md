@@ -12,7 +12,7 @@ All of the below function will return a `pattern` struct which can then be used 
   | fadeOut      |real             |Optional, the fade out of the sound(in **milliseconds**), defaults to **0**(no fade out) |
   | group      |string  |Optional, the name of the group to add this pattern to                                             |
 
-The single pattern plays a single sound with a optional fade in/out, it can also be looped. If `loop` is set to true, the sound will loop indefinitely until it's stopped by either [`PhonixStop()`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixstopindex) or `[PhonixStopNow()`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixstopnowindex).
+The single pattern plays a single sound with a optional fade in/out, it can also be looped. If `loop` is set to true, the sound will loop indefinitely until it's stopped by either [`PhonixStop()`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixstopindex) or [`PhonixStopNow()`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixstopnowindex).
 
 ### `PhonixCreateQueue(assetIndexArr, loop, [fadeIn], [fadeOut], [group])`
   Returns: a pattern struct
