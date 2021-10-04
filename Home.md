@@ -4,7 +4,7 @@
 
 
 ### System
-* [PhonixTick()](#phonixtick())
+* [PhonixTick()](#phonixtick)
 * `PhonixSetMasterGain(gain)`
 * `PhonixGetMasterGain()`
 * `PhonixCreateListener(x, y)`
