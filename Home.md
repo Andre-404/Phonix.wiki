@@ -17,12 +17,12 @@
 * [`PhonixGetGroupGain(group_name)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgetgroupgaingroupname)
 
 ### Audio Mangemnt
-* `PhonixPlay(pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
-* `PhonixTransition(soundId, next_pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
-* `PhonixStop(index)`
-* `PhonixStopNow(index)`
-* `PhonixPause(index)`
-* `PhonixUnpause(index)`
+* [`PhonixPlay(pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixplaypattern-priority-x-y-z-falloff_ref-falloff_max-falloff_factor)
+* [`PhonixTransition(soundId, next_pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixtransitionsoundid-next_pattern-priority-x-y-z-falloff_ref-falloff_max-falloff_factor)
+* [`PhonixStop(index)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixstopindex)
+* [`PhonixStopNow(index)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixstopnowindex)
+* [`PhonixPause(index)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixpauseindex)
+* [`PhonixResume(index)`](https://github.com/Andre-404/Phonix/wiki/Audio-management-functions#phonixresumeindex)
 * `PhonixSetFade(pattern, fadeIn, fadeOut)`
 
 ### Patterns
