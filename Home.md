@@ -1,2 +1,32 @@
-Welcome to the Phonix wiki!
+# Phonix wiki
 
+***
+
+
+### System
+* `PhonixTick()`
+* `PhonixSetMasterGain(gain)`
+* `PhonixGetMasterGain()`
+* `PhonixCreateListener(x, y)`
+
+### Group Managment
+* `PhonixCreateGroup(groupName, gain)`
+* `PhonixSetGroupGain(groupName, gain)`
+* `PhonixGetGroupGain(groupName)`
+
+### Audio Mangemnt
+* `PhonixPlay(pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
+* `PhonixStop(index)`
+* `PhonixStopNow(index)`
+* `PhonixPause(index)`
+* `PhonixUnpause(index)`
+* `PhonixTransition(soundId, nextPattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
+* `PhonixSetFade(pattern, fadeIn, fadeOut)`
+
+### Patterns
+* `PhonixCreateSingle(assetIndex, loop, [fadeIn], [fadeOut], [group])`
+* `PhonixCreateQueue(assetIndexArr, loop, [fadeIn], [fadeOut], [group])`
+* `PhonixCreateRandom(assetIndexArr, [fadeIn], [fadeOut], [group])`
+
+### Misc
+* `PhonixValueIsValid(value)`
