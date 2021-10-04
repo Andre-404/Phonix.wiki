@@ -13,7 +13,7 @@ Returns: a listener struct
 | x         | real        | The world x coordinate|
 | y         | real        | The world y coordinate|
 
-Returns a listener struct which can then be modified further with the use of its methods.
+Returns a [listener](#https://github.com/Andre-404/Phonix/wiki/Listener#listener) struct which can then be modified further with the use of its methods.
 
 ### `PhonixSetMasterGain(gain)`
 Returns: N/A
