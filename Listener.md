@@ -23,7 +23,7 @@ The listener struct is a compact system that encompasses the audio_listener_* fu
   | ----------| ----------- | ----------  |
   | array      |array             |A array containing 6 elements in the following order: [lookat_x, lookat_y, lookat_z, up_x, up_y, up_z]|
 
-  The default orientation can be configured with the `PHONIX_DEFAULT_LISTENER_ORIENTATION` macro in PhonixConfig().
+  The default orientation can be configured with the `PHONIX_DEFAULT_LISTENER_ORIENTATION` macro in [`PhonixConfig()`](https://github.com/Andre-404/Phonix/wiki/System#phonixconfig).
 
 </details>
 
