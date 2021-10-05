@@ -114,6 +114,19 @@ Note: this function will only work if the sound is marked as 3D.
 </details>
 
 <details>
+  <summary><code>.GetPitch()</code></summary>
+
+  Returns: real, the pitch of the sound.
+
+  | Index      | Datatype    | Description |
+  | ----------| ----------- | ----------  |
+  | None      |           |             |
+
+</details>
+
+
+
+<details>
   <summary><code>.GetSoundIndex()</code></summary>
 
   Returns: integer, the unique sound index of the currently playing sound.
@@ -195,16 +208,58 @@ Note: this function will only work if the sound is marked as 3D.
 </details>
 
 <details>
-  <summary><code>.SetGain(gain, gain_rate, [apply_group_gain])</code></summary>
+  <summary><code>.SetGainTarget(gainTarget, gainRate, [applyGroupGain])</code></summary>
+
+  Returns: N/A
+
+  | Name      | Datatype    | Description |
+  | ----------| ----------- | ----------  |
+  | gainTarget      |real          |The desired gain of the sound, modifies the `base gain` inside the struct           |
+  | gainRate      |real          |The maximum permitted gain change per frame            |
+  | applyGroupGain      |bool          |Optional, whether to apply group gain(if the sound is part of any group), defaults to `true`| 
+
+Sets the target for gain, it will tween towards the `gainTarget` at a maximum value of `gainRate` every frame.
+
+Note: The gain of the sound is calculated like this: `base gain` * `fade in/out` * `group gain`(if its being applied) * `master gain` * `audio asset gain`.
+
+</details>
+
+<details>
+  <summary><code>.SetGain(gain)</code></summary>
 
   Returns: N/A
 
   | Name      | Datatype    | Description |
   | ----------| ----------- | ----------  |
   | gain      |real          |The desired gain of the sound, modifies the `base gain` inside the struct           |
-  | gain_rate      |real          |The maximum permitted gain change per frame            |
-  | apply_group_gain      |bool          |Optional, whether to apply group gain(if the sound is part of any group), defaults to `true`| 
 
-Note: The gain of the sound is calculated like this: `base gain` * `fade in/out` * `group gain`(if its being applied) * `master gain` * `audio asset gain`.
+Unlike `.SetGainTarget()`, this function will immediately set the gain of the sound.
+
+</details>
+
+<details>
+  <summary><code>.SetPitchTarget(pitchTarget, pitchRate)</code></summary>
+
+  Returns: N/A
+
+  | Name      | Datatype    | Description |
+  | ----------| ----------- | ----------  |
+  | pitchTarget      |real          |The desired pitch of the sound, modifies the `pitch` inside the struct           |
+  | pitchRate     |real          |The maximum permitted gain change per frame            |
+
+Sets the target for pitch, it will tween towards the `pitchTarget` at a maximum value of `pitchRate` every frame.
+
+</details>
+
+<details>
+  <summary><code>.SetPitch(pitch)</code></summary>
+
+  Returns: N/A
+
+  | Name      | Datatype    | Description |
+  | ----------| ----------- | ----------  |
+  | pitch      |real          |The desired pitch of the sound, modifies the `pitch` inside the struct           |
+
+Unlike `.SetPitchTarget()`, this function will immediately set the pitch of the sound.
 
 </details>
