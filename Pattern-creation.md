@@ -44,9 +44,9 @@ The random pattern will play a single random sound from the given array `assetIn
 
   | Name      | Datatype    | Description |
   | ----------| ----------- | ----------  |
-  | intro      |real             |The gms audio asset index to use for the intro    |
-  | loop      |real             |The gms audio asset index to use for the main loop, this part will loop indefinitely until either `PhonixStop()` or `PhonixStopNow()` is called      |
-  | outro      |real             |The gms audio asset index to use for the outro     |
+  | intro      |gms2 audio asset             |The gms audio asset index to use for the intro    |
+  | loop      |gms2 audio asset             |The gms audio asset index to use for the main loop, this part will loop indefinitely until either `PhonixStop()` or `PhonixStopNow()` is called      |
+  | outro      |gms2 audio asset            |The gms audio asset index to use for the outro     |
   | fadeIn      |real             |Optional, the fade in of the sound(in **miliseconds**, defaults to **0**(no fade in)     |
   | fadeOut      |real             |Optional, the fade out of the sound(in **miliseconds**), defaults to **0**(no fade out) |
   | group      |string  |Optional, the name of the group to add this pattern to                                             |
