@@ -29,6 +29,7 @@
 * [`PhonixCreateSingle(assetIndex, loop, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatesingleassetindex-loop-fadein-fadeout-group)
 * [`PhonixCreateQueue(assetIndexArr, loop, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatequeueassetindexarr-loop-fadein-fadeout-group)
 * [`PhonixCreateRandom(assetIndexArr, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreaterandomassetindexarr-loop-fadein-fadeout-group)
+* [`PhonixCreateLoop(intro, loop, outro, [fadeIn], [fadeOut], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreateloopintro-loop-outro-loop-fadein-fadeout-group)
 
 ### Misc
 * [`PhonixValueIsValid(value)`](https://github.com/Andre-404/Phonix/wiki/Miscellaneous#phonixvalueisvalidvalue)
