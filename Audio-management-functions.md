@@ -14,6 +14,8 @@
   | falloff_max      |real             |Optional, the falloff maximum distance of the audio emitter, defaults to `PHONIX_DEFAULT_FALLOFF_MAX` |
   | falloff_factor      |real  |Optional, the falloff factor of the audio emitter, defaults to `PHONIX_DEFAULT_FALLOFF_FACTOR`                         |
 
+Note: you can also provide a gms2 audio asset index instead of a pattern and a `single` pattern will be generated automatically and played.
+
 
 ### `PhonixTransition(soundID, next_pattern, priority, [x], [y], [z], [falloff_ref], [falloff_max], [falloff_factor])`
   Returns: a [sound player struct](https://github.com/Andre-404/Phonix/wiki/Sound-player-struct#sound-player-methods).
