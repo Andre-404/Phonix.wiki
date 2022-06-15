@@ -6,6 +6,7 @@
 
 [Patterns](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#patterns)
 
+[Pattern methods](https://github.com/Andre-404/Phonix/wiki/Pattern-methods#pattern-methods)
 
 [Listener](https://github.com/Andre-404/Phonix/wiki/Listener#listener)
 
