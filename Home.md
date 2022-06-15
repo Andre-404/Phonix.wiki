@@ -15,9 +15,9 @@
 * [`phonixCreateGroup(groupName, [parentGroupName])`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixcreategroupgroupname-gain)
 * [`phonixSetGroupGain(groupName, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixsetgroupgaingroupname-gain)
 * [`phonixGetGroupGain(groupName)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgetgroupgaingroupname)
-* [`phonixGroupStop([fadeOut])`]
-* [`phonixGroupPause([fadeOut])`]
-* [`phonixGroupResume([fadeIn])`]
+* [`phonixGroupStop(groupName, [fadeOut])`]
+* [`phonixGroupPause(groupName, [fadeOut])`]
+* [`phonixGroupResume(groupName, [fadeIn])`]
 
 
 ### Audio Mangement
