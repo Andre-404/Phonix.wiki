@@ -12,12 +12,12 @@
 
 
 ### Group Managment
-* [`phonixCreateGroup(groupName, [parentGroupName])`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixcreategroupgroupname-gain)
+* [`phonixCreateGroup(groupName, [parentGroupName])`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixcreategroupgroupname-parentgroupname)
 * [`phonixSetGroupGain(groupName, gain)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixsetgroupgaingroupname-gain)
 * [`phonixGetGroupGain(groupName)`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgetgroupgaingroupname)
-* [`phonixGroupStop(groupName, [fadeOut])`]
-* [`phonixGroupPause(groupName, [fadeOut])`]
-* [`phonixGroupResume(groupName, [fadeIn])`]
+* [`phonixGroupStop(groupName, [fadeOut])`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgroupstopgroupname-fadeout)
+* [`phonixGroupPause(groupName, [fadeOut])`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgrouppausegroupname-fadeout)
+* [`phonixGroupResume(groupName, [fadeIn])`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgroupresumegroupname-fadein)
 
 
 ### Audio Mangement
