@@ -12,9 +12,11 @@ All patterns share the following methods which can be used to manipulate them an
   | ----------| ----------- | ----------  |
   | fadeInTimer| real            | Time(in ms) needed for gain to reach 1.            |
 
+Note: `.play()` method cannot be used on sounds which are currently stopping.
+
 </details>
 
-Note: `.play()` method cannot be used on sounds which are currently stopping.
+
 
 <details>
   <summary><code>.pause([fadeOutTimer])</code></summary>
@@ -25,9 +27,10 @@ Note: `.play()` method cannot be used on sounds which are currently stopping.
   | ----------| ----------- | ----------  |
   | fadeOutTimer| real            | Time(in ms) needed for gain to reach 0 and for the sound to pause            |
 
+Note: `.pause()` method cannot be used on sounds which are currently stopping.
+
 </details>
 
-Note: `.pause()` method cannot be used on sounds which are currently stopping.
 
 <details>
   <summary><code>.stop([fadeOutTimer])</code></summary>
