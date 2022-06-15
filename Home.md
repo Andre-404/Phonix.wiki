@@ -20,9 +20,6 @@
 * [`phonixGroupResume(groupName, [fadeIn])`](https://github.com/Andre-404/Phonix/wiki/Group-functions#phonixgroupresumegroupname-fadein)
 
 
-### Audio Mangement
-
-
 ### Patterns
 * [`phonixCreateSingle(assetIndex, [priority], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreatesingleassetindex-loop-fadein-fadeout-group)
 * [`PhonixCreateRandom(assetIndexArr, [priority], [group])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreaterandomassetindexarr-loop-fadein-fadeout-group)
