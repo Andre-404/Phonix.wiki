@@ -28,4 +28,4 @@
 
 ### Misc
 * [`phonixValueIsValid(value)`](https://github.com/Andre-404/Phonix/wiki/Miscellaneous#phonixvalueisvalidvalue)
-* [`phonixTransition(phonixSound1, phonixSound2, [fadeTimer])`](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#phonixcreateloopintro-loop-outro-loop-fadein-fadeout-group)
+* [`phonixTransition(phonixSound1, phonixSound2, [fadeTimer])`](https://github.com/Andre-404/Phonix/wiki/Miscellaneous#phonixtransitionphonixsound1-phonixsound2-fadetimer)
