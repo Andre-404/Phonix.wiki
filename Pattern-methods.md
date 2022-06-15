@@ -112,21 +112,6 @@ Note: `.pause()` method cannot be used on sounds which are currently stopping.
 </details>
 
 <details>
-  <summary><code>.getWorldPos()</code></summary>
-
-  Returns: array, the coordinates of the audio emitter playing this audio.
-
-  | Index      | Datatype    | Description |
-  | ----------| ----------- | ----------  |
-  | [0]      |real          |The x coordinate of the audio emitter            |
-  | [1]      |real          |The y coordinate of the audio emitter            |
-  | [2]      |real          |The z coordinate of the audio emitter            |
-
-Note: this function will only work if the user has used the setEmitterInfo method prior to calling this function.
-
-</details>
-
-<details>
   <summary><code>.getPitch()</code></summary>
 
   Returns: real, the pitch of the sound.
@@ -137,6 +122,20 @@ Note: this function will only work if the user has used the setEmitterInfo metho
 
 </details>
 
+<details>
+  <summary><code>.getWorldPos()</code></summary>
+
+  Returns: array, the coordinates of the audio emitter playing this audio.
+
+  | Index      | Datatype    | Description |
+  | ----------| ----------- | ----------  |
+  | [0]      |real          |The x coordinate of the audio emitter            |
+  | [1]      |real          |The y coordinate of the audio emitter            |
+  | [2]      |real          |The z coordinate of the audio emitter            |
+
+Note: this function will only work if the user has used the `.setEmitterInfo()` method prior to calling this method.
+
+</details>
 
 <details>
   <summary><code>.getFalloff()</code></summary>
@@ -149,9 +148,7 @@ Note: this function will only work if the user has used the setEmitterInfo metho
   | [1]      |real          |The falloff maximum distance            |
   | [2]      |real          |The falloff factor           |
 
-The default falloff parameters can be configured with the following parameters: `PHONIX_DEFAULT_FALLOFF_REFERENCE`, `PHONIX_DEFAULT_FALLOFF_MAX` and `PHONIX_DEFAULT_FALLOFF_FACTOR`, which can be configured in the [`PhonixConfig()`](https://github.com/Andre-404/Phonix/wiki/System#phonixconfig) script.
-
-Note: this function will only work if the sound is marked as 3D.
+Note: this function will only work if the user has used `.setEmitterInfo()` prior to calling this method.
 </details>
 
 ### Setters
@@ -204,5 +201,7 @@ Note: this function will only work if the sound is marked as 3D.
   | falloffFactor      |real          |Optional, the falloff factor, defaults to PHONIX_DEFAULT_FALLOFF_FACTOR            | 
 
 Note: for more information on how falloff works, see [here](https://manual-en.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FAsset_Management%2FAudio%2FAudio_Emitters%2Faudio_emitter_falloff.htm&rhsearch=falloff&rhhlterm=falloff)
+
+Note 2: The default falloff parameters can be configured with the following parameters: `PHONIX_DEFAULT_FALLOFF_REFERENCE`, `PHONIX_DEFAULT_FALLOFF_MAX` and `PHONIX_DEFAULT_FALLOFF_FACTOR`, which can be configured in the [`PhonixConfig()`](https://github.com/Andre-404/Phonix/wiki/System#phonixconfig) script.
 
 </details>
