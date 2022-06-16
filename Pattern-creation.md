@@ -30,7 +30,7 @@ The random pattern will play a single random sound from the given array `assetIn
   | ----------| ----------- | ----------  |
   | assetIndex      |gms2 audio asset              |The audio asset to use.|
   | introEnd      |real             |Optional, the end of the intro segment(in ms), when the track reaches the end(or outroStart) it will loop back to this point, defaults to 0.|
- | outroEnd      |real             |Optional, the start of the outro segment(in ms), when stopping the sound, the track position will jump to this point and play until the end, defaults to end of track.|
+ | outroStart      |real             |Optional, the start of the outro segment(in ms), when stopping the sound, the track position will jump to this point and play until the end, defaults to end of track.|
   | priority      |real             |Optional, the priority of the sound, defaults to 1.|
   | group      |string             |Optional, the name of the group that this sound belongs to, defaults to "master".|
 
