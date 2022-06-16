@@ -7,7 +7,7 @@ Returns: bool, whether the inputted value is a valid sound player struct.
   | value      |any             |The value you wish to check.           |
 
 ### `phonixTransition(phonixSound1, phonixSound2, [fadeTimer])`
-Returns: bool, whether the inputted value is a valid sound player struct.
+Returns: [phonix sound struct](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#patterns), `phonixSound2`.
   | Name      | Datatype    | Description |
   | ----------| ----------- | ----------  |
   | phonixSound1 |[phonix sound struct](https://github.com/Andre-404/Phonix/wiki/Pattern-creation#patterns)|The sound that you're transitioning from|
