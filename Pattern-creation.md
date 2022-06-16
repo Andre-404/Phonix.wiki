@@ -36,3 +36,4 @@ The random pattern will play a single random sound from the given array `assetIn
 
 The loop pattern will loop between `introEnd` and `outroStart`, and upon stopping will play from `outroStart` till the end of the track.
 
+Note: when stopping a loop pattern, setting the `fadeOutTimer` to **0** will cause the sound to stop immediately, however if outroStart is defined and `fadeOutTimer` is set to any other value, it will play the entire outro, regardless of the value of `fadeOutTimer`.
